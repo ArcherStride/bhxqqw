@@ -1,0 +1,20 @@
+{
+    "exchanges": {
+        "FORTS": {
+            "commission_plan_exchange_futures": {
+                "currency": 0.00462,
+                "interest_rate": 0.0165,
+                "stock": 0.0198,
+                "index": 0.0066,
+                "commodities": 0.0132
+            },
+            "commission_plan_clearing_futures": {
+                "currency": 0.0,
+                "interest_rate": 0.0,
+                "stock": 0.0,
+                "index": 0.0,
+                "commodities": 0.0
+            }
+        }
+    }
+}

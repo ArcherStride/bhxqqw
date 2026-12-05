@@ -1,0 +1,92 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+/target
+.DS_Store
+/materials
+TODO's.txt
+/portfolios/Debug_Portfolio.json
+out.csv
+Cargo.lock
+/SWAP
+/python/VM
+.venv
+SYMI*
+/Tickers*
+/materials
+
+# --- Code Factory runtime (auto-added by prepare_factory.sh) ---
+/.code-factory
+__pycache__/
+*.pyc
+/.agents
+*.log
+prepare_factory.sh
+task.yaml
+/example
+
+# Backtest run artifacts
+/opt_results
+compcomparison_report.csv
+
+# --- Code Factory (auto-added by prepare_factory.sh) ---
+.agents/
+.code-factory/
+__pycache__/
+*.pyc
+
+# --- Code Factory (auto-added by prepare_factory.ps1) ---
+.agents/
+.code-factory/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# --- Code Factory (auto-added by prepare_factory.ps1) ---
+.agents/
+.code-factory/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.env
+*.pem
+*.key
+task.yaml
+start.cmd
+start.sh
+
+# --- Code Factory (auto-added by prepare_factory.ps1) ---
+.agents/
+.code-factory/
+.kimi-code/mcp.json
+.kimi-code/vendor/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.env
+*.pem
+*.key
+task.yaml
+start.cmd
+start.sh
+
+# --- Sensitive data, TSLab materials and local-only artifacts (task_S0) ---
+# Factory task definitions of the current run (e.g. task_S0.yaml).
+task*.yaml
+# Machine-local registration and secret material.
+.kimi-code/local.toml
+credentials
+*.secret.json
+# Owner's real materials* trees (TSLab sources, captures, traces) stay untracked.
+materials*/
+# Packet captures, TSLab user traces and reference strategy files.
+captures/
+*.pcap*
+tslab_user_trace.xlsx
+*.fws
+# Local backup of the launcher: kept on disk, never committed.
+/start.sh.bak
